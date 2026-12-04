@@ -1,0 +1,57 @@
+﻿WI-FI NETWORK ANALYZER PRO
+Run: 2026-12-04 08:58:05
+Overall: ATTENTION REQUIRED
+Likely bottleneck: Likely local Wi-Fi/router segment: gateway latency or packet loss is elevated.
+
+Privacy: identifiers and IP addresses omitted.
+Wi-Fi | Connection | Disconnected | FAIL
+Wi-Fi | Band / channel |  /  | INFO
+  Radio type: 
+Wi-Fi | Link rate | RX  / TX  Mbps | INFO
+  PHY link rate is not real internet throughput.
+Local network | Router latency | No replies | FAIL
+  100% packet loss; router address hidden from report.
+Internet | Cloudflare 1.1.1.1 | 457.1 ms avg | FAIL
+  35% loss; min 48 / max 1286 ms.
+Internet | Google 8.8.8.8 | 103.4 ms avg | WARNING
+  0% loss; min 34 / max 380 ms.
+DNS | Lookup time | 594.5 ms | FAIL
+  One lookup; DNS caching can affect this measurement.
+DNS safety | Server 1.1.1.2 | Answers in 161 ms | PASS
+  Cloudflare scam & malware filter
+DNS safety | Server 1.0.0.2 | Answers in 130 ms | PASS
+  Cloudflare scam & malware filter
+DNS safety | Server Router (local) | Answers in 200 ms | INFO
+  Router DNS (filtering unknown)
+DNS safety | Server 8.8.8.8 | Answers in 110 ms | INFO
+  Google DNS (no scam filter)
+DNS safety | Server 8.8.4.4 | Answers in 117 ms | INFO
+  Google DNS (no scam filter)
+DNS safety | Server 2606:4700:4700::1111 | Answers in 72 ms | INFO
+  Cloudflare DNS (no scam filter)
+DNS safety | Server 2001:4860:4860::8888 | Answers in 97 ms | INFO
+  Google DNS (no scam filter)
+DNS safety | Scam-link filter | Partial | WARNING
+  Some DNS servers filter and some do not. Windows may use either, so scam links can still open. To protect every device at home, set 1.1.1.2 / 1.0.0.2 as DNS on the router.
+Routing | Traceroute | 8 responding hops | INFO
+  Non-responding hops are common; this alone does not prove packet loss.
+Wi-Fi environment | Nearby networks | 0 detected | INFO
+  Channel counts: Not available. Scan is a snapshot, not a full RF spectrum analysis.
+Throughput | Download | 3.4 Mbps | FAIL
+  Compare against your subscribed plan; server conditions affect results.
+Throughput | Upload | 6.8 Mbps | WARNING
+Auto repair | Safe repair assessment | No action needed | INFO
+  No safe automatic repair was indicated by this run.
+Post-repair | Verification | No repair applied | INFO
+  Initial diagnostic results remain the baseline.
+
+SMART AUTO REPAIR: No network-disruptive repair was applied.
+No safe repair needed | Skipped | Not applicable
+Restart Wi-Fi adapter | Not run: Administrator required | Not run
+
+Recommendations:
+- Move closer to the router and compare signal/RSSI; avoid placing the router behind metal or inside a cabinet.
+- Local gateway response is elevated. Test near the router, pause heavy local transfers, and compare a wired Ethernet test.
+- External ping loss observed. Repeat at another time and compare multiple destinations; ICMP may be deprioritized.
+- Throughput is low in this sample. Compare against your subscribed plan, test via Ethernet, and repeat without VPN or large downloads.
+- DNS resolution is failing or slow. Try another resolver only after confirming the issue is repeatable.

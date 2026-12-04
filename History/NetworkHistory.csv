@@ -1,0 +1,3 @@
+﻿"Timestamp","SignalPercent","RSSIdBm","Band","Channel","LinkRxMbps","LinkTxMbps","RouterAvgMs","RouterLossPct","CloudflareAvgMs","CloudflareLossPct","GoogleAvgMs","GoogleLossPct","DnsMs","DownloadMbps","UploadMbps","Overall"
+"2026-12-01T21:16:18",,,,,,,,"100","5.2","5","7.6","0","58.5","10.6","15.8","ATTENTION REQUIRED"
+"2026-12-04T08:58:05",,,,,,,,"100","457.1","35","103.4","0","594.5","3.4","6.8","ATTENTION REQUIRED"

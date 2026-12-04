@@ -1,0 +1,50 @@
+2026-12-01T21:18:19  DHCP listener started on UDP 67
+2026-12-01T21:18:25  DHCP type 3 from 52-32-5C-F0-5F-F0 ip=10.128.1.128 host= vendor=
+2026-12-01T21:18:33  DHCP type 3 from 92-6C-0B-C7-C2-88 ip=10.128.2.161 host=V2151 vendor=android-dhcp-14
+2026-12-01T21:18:45  DHCP listener started on UDP 67
+2026-12-01T21:18:46  DHCP type 3 from 96-FC-04-F0-32-78 ip=10.128.0.128 host=OnePlus-Nord-CE-2 vendor=android-dhcp-13
+2026-12-01T21:18:46  DHCP type 3 from E2-50-EF-8D-B2-0A ip=10.128.2.86 host=Asif-s-Oneplus vendor=android-dhcp-14
+2026-12-01T21:18:58  DHCP type 3 from 66-A9-1F-5E-E7-59 ip=10.128.0.83 host=Nitin vendor=android-dhcp-13
+2026-12-01T21:19:25  DHCP type 3 from 52-32-5C-F0-5F-F0 ip=10.128.1.128 host= vendor=
+2026-12-01T21:19:50  DHCP type 1 from DE-B3-47-F8-07-C0 ip= host=OnePlus-11R-5G vendor=android-dhcp-16
+2026-12-01T21:19:51  DHCP type 3 from DE-B3-47-F8-07-C0 ip=10.128.0.204 host=OnePlus-11R-5G vendor=android-dhcp-16
+2026-12-01T21:19:54  DHCP type 1 from 82-68-54-BC-07-68 ip= host=realme-7 vendor=android-dhcp-12
+2026-12-01T21:19:54  DHCP type 3 from 82-68-54-BC-07-68 ip=192.168.2.128 host=realme-7 vendor=android-dhcp-12
+2026-12-01T21:20:12  DHCP type 1 from 16-06-0F-53-3B-67 ip= host=Pixel-7-Pro vendor=android-dhcp-16
+2026-12-01T21:20:12  DHCP type 3 from 16-06-0F-53-3B-67 ip=10.128.0.251 host=Pixel-7-Pro vendor=android-dhcp-16
+2026-12-01T21:20:13  DHCP type 1 from DE-B3-47-F8-07-C0 ip= host=OnePlus-11R-5G vendor=android-dhcp-16
+2026-12-01T21:20:13  DHCP type 3 from DE-B3-47-F8-07-C0 ip=10.128.0.204 host=OnePlus-11R-5G vendor=android-dhcp-16
+2026-12-01T21:20:15  DHCP type 1 from 90-E8-68-F1-2A-67 ip= host=PRAKHARDUBEY vendor=MSFT 5.0
+2026-12-01T21:20:15  DHCP type 3 from 90-E8-68-F1-2A-67 ip=10.128.0.166 host=PRAKHARDUBEY vendor=MSFT 5.0
+2026-12-01T21:20:16  DHCP type 3 from BC-F8-7E-45-0D-C4 ip=10.128.0.58 host=LGwebOSTV vendor=
+2026-12-01T21:20:20  DHCP type 3 from BC-F8-7E-45-0A-40 ip=10.128.0.161 host=LGwebOSTV vendor=
+2026-12-01T21:20:25  DHCP type 3 from BC-F8-7E-45-1A-06 ip=192.168.2.81 host=LGwebOSTV vendor=
+2026-12-01T21:20:42  DHCP type 3 from 90-E8-68-F1-2A-67 ip=10.128.0.166 host=PRAKHARDUBEY vendor=MSFT 5.0
+2026-12-01T21:20:47  DHCP type 1 from 96-FC-04-F0-32-78 ip= host=OnePlus-Nord-CE-2 vendor=android-dhcp-13
+2026-12-01T21:20:47  DHCP type 3 from 96-FC-04-F0-32-78 ip=10.128.0.128 host=OnePlus-Nord-CE-2 vendor=android-dhcp-13
+2026-12-01T21:20:59  DHCP type 1 from 9E-E3-5C-20-B0-FA ip= host=Md-Badrun-Nafis-s-S25-Ultra vendor=android-dhcp-17
+2026-12-01T21:20:59  DHCP type 3 from 9E-E3-5C-20-B0-FA ip=10.128.0.47 host=Md-Badrun-Nafis-s-S25-Ultra vendor=android-dhcp-17
+2026-12-01T21:21:16  DHCP type 3 from BC-F8-7E-45-BE-90 ip=10.128.0.109 host=LGwebOSTV vendor=
+2026-12-01T21:21:24  DHCP type 1 from 82-68-54-BC-07-68 ip= host=realme-7 vendor=android-dhcp-12
+2026-12-01T21:21:25  DHCP type 1 from 82-68-54-BC-07-68 ip= host=realme-7 vendor=android-dhcp-12
+2026-12-01T21:21:27  DHCP type 1 from 82-68-54-BC-07-68 ip= host=realme-7 vendor=android-dhcp-12
+2026-12-01T21:21:28  DHCP type 3 from 82-68-54-BC-07-68 ip=192.168.2.128 host=realme-7 vendor=android-dhcp-12
+2026-12-01T21:21:41  DHCP type 3 from 9E-73-22-C5-D8-E2 ip=10.128.0.69 host= vendor=
+2026-12-01T21:21:51  DHCP type 3 from 9E-73-22-C5-D8-E2 ip=10.128.0.69 host= vendor=
+2026-12-01T21:21:55  DHCP type 1 from 1A-63-EB-61-D0-59 ip= host= vendor=
+2026-12-01T21:21:56  DHCP type 3 from 1A-63-EB-61-D0-59 ip=10.128.0.127 host= vendor=
+2026-12-01T21:22:01  DHCP type 3 from 9E-73-22-C5-D8-E2 ip=10.128.0.69 host= vendor=
+2026-12-01T21:22:12  DHCP type 3 from 9E-73-22-C5-D8-E2 ip=10.128.0.69 host= vendor=
+2026-12-01T21:22:25  DHCP type 3 from 82-68-54-BC-07-68 ip=192.168.2.128 host=realme-7 vendor=android-dhcp-12
+2026-12-01T21:22:36  DHCP type 3 from B8-94-E7-21-0B-DD ip=10.128.2.105 host=Redmi-9-Power vendor=android-dhcp-11
+2026-12-01T21:22:36  DHCP type 3 from 52-32-5C-F0-5F-F0 ip=10.128.1.128 host= vendor=
+2026-12-01T21:22:40  DHCP type 3 from DC-F5-1B-4C-88-46 ip=10.128.2.74 host=LGwebOSTV vendor=
+2026-12-01T21:23:03  DHCP type 3 from 62-25-8E-80-4F-CC ip=10.128.1.234 host=S20-FE-milik-RAUDATUL vendor=android-dhcp-13
+2026-12-01T21:23:07  DHCP type 3 from BC-F8-7E-45-0A-40 ip=10.128.0.161 host=LGwebOSTV vendor=
+2026-12-01T21:23:18  DHCP type 1 from E2-F7-5E-08-E1-A5 ip= host=Nothing-Phone-4a-Pro vendor=android-dhcp-17
+2026-12-01T21:23:18  DHCP type 1 from E2-F7-5E-08-E1-A5 ip= host=Nothing-Phone-4a-Pro vendor=android-dhcp-17
+2026-12-01T21:23:18  DHCP type 3 from E2-F7-5E-08-E1-A5 ip=10.128.1.117 host=Nothing-Phone-4a-Pro vendor=android-dhcp-17
+2026-12-01T21:24:03  DHCP type 3 from 32-83-25-74-4C-4A ip=10.128.2.72 host=Galaxy-A06 vendor=android-dhcp-16
+2026-12-01T21:24:46  DHCP type 3 from DC-F5-1B-4A-39-DE ip=10.128.2.51 host=LGwebOSTV vendor=
+2026-12-01T21:24:59  DHCP type 3 from 30-E3-A4-3A-29-42 ip=10.128.2.75 host=HYDPCM683531L vendor=MSFT 5.0
+2026-12-01T21:25:31  DHCP type 3 from BC-F8-7E-45-19-10 ip=10.128.0.157 host=LGwebOSTV vendor=

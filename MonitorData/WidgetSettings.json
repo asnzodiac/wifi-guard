@@ -1,0 +1,16 @@
+﻿{
+    "Expanded":  true,
+    "Corner":  "BottomRight",
+    "SpeedEvery":  30,
+    "LastFastDay":  "",
+    "ScreenY":  954,
+    "AutoStart":  true,
+    "AutoStartAsked":  true,
+    "FastMode":  "Daily",
+    "FastMbps":  50,
+    "AlertAll":  false,
+    "SlowMbps":  10,
+    "Voice":  true,
+    "Character":  "Ambaan",
+    "ScreenX":  1749
+}

@@ -1,0 +1,47 @@
+﻿WI-FI NETWORK ANALYZER PRO
+Run: 2026-12-01 21:16:18
+Overall: ATTENTION REQUIRED
+Likely bottleneck: Likely local Wi-Fi/router segment: gateway latency or packet loss is elevated.
+
+Privacy: identifiers and IP addresses omitted.
+Wi-Fi | Connection | Disconnected | FAIL
+Wi-Fi | Band / channel |  /  | INFO
+  Radio type: 
+Wi-Fi | Link rate | RX  / TX  Mbps | INFO
+  PHY link rate is not real internet throughput.
+Local network | Router latency | No replies | FAIL
+  100% packet loss; router address hidden from report.
+Internet | Cloudflare 1.1.1.1 | 5.2 ms avg | WARNING
+  5% loss; min 4 / max 6 ms.
+Internet | Google 8.8.8.8 | 7.6 ms avg | PASS
+  0% loss; min 6 / max 11 ms.
+DNS | Lookup time | 58.5 ms | PASS
+  One lookup; DNS caching can affect this measurement.
+DNS safety | Server Router (local) | NOT ANSWERING | FAIL
+  Router DNS (filtering unknown)
+DNS safety | Server 8.8.8.8 | Answers in 1019 ms | INFO
+  Google DNS (no scam filter)
+DNS safety | Server 4.2.2.2 | Answers in 71 ms | INFO
+  Unknown DNS provider
+DNS safety | Scam-link filter | Off | WARNING
+  Using Google DNS (no scam filter) + Unknown DNS provider. Scam and phishing links are not blocked. To protect every device at home, set 1.1.1.2 / 1.0.0.2 as DNS on the router.
+Routing | Traceroute | 5 responding hops | INFO
+  Non-responding hops are common; this alone does not prove packet loss.
+Wi-Fi environment | Nearby networks | 0 detected | INFO
+  Channel counts: Not available. Scan is a snapshot, not a full RF spectrum analysis.
+Throughput | Download | 10.6 Mbps | WARNING
+  Compare against your subscribed plan; server conditions affect results.
+Throughput | Upload | 15.8 Mbps | PASS
+Auto repair | Safe repair assessment | No action needed | INFO
+  No safe automatic repair was indicated by this run.
+Post-repair | Verification | No repair applied | INFO
+  Initial diagnostic results remain the baseline.
+
+SMART AUTO REPAIR: No network-disruptive repair was applied.
+No safe repair needed | Skipped | Not applicable
+Restart Wi-Fi adapter | Not run: Administrator required | Not run
+
+Recommendations:
+- Move closer to the router and compare signal/RSSI; avoid placing the router behind metal or inside a cabinet.
+- Local gateway response is elevated. Test near the router, pause heavy local transfers, and compare a wired Ethernet test.
+- External ping loss observed. Repeat at another time and compare multiple destinations; ICMP may be deprioritized.
