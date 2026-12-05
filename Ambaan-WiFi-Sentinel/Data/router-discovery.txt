@@ -1,0 +1,16 @@
+﻿Router: 192.168.31.1
+Checked: 2026-12-04T09:55:03
+This report contains no passwords or login tokens.
+
+
+Port TCP             URL                        HTTP                                Title Server
+---- ---             ---                        ----                                ----- ------
+  80 Open            http://192.168.31.1:80/    TCP open; no readable HTTP response             
+ 443 Open            https://192.168.31.1:443/  TCP open; no readable HTTP response             
+8080 Open            http://192.168.31.1:8080/  HTTP response: 503                              
+8443 Open            https://192.168.31.1:8443/ TCP open; no readable HTTP response             
+8000 Closed/filtered http://192.168.31.1:8000/  Not tested (port closed)                        
+8888 Closed/filtered http://192.168.31.1:8888/  Not tested (port closed)                        
+
+
+

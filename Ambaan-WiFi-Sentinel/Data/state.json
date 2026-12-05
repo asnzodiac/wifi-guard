@@ -1,0 +1,69 @@
+﻿{
+    "Devices":  [
+                    {
+                        "MAC":  "08-8F-C3-1B-67-C0",
+                        "IP":  "192.168.31.22",
+                        "FirstSeen":  "2026-12-04T10:52:27",
+                        "LastSeen":  "2026-12-05T09:21:51",
+                        "Online":  true,
+                        "MissingScans":  0
+                    },
+                    {
+                        "MAC":  "6C-6A-77-39-19-BC",
+                        "IP":  "192.168.31.203",
+                        "FirstSeen":  "2026-12-04T10:52:27",
+                        "LastSeen":  "2026-12-05T09:21:51",
+                        "Online":  true,
+                        "MissingScans":  0
+                    },
+                    {
+                        "MAC":  "4E-7C-E8-AB-6B-6C",
+                        "IP":  "192.168.31.5",
+                        "FirstSeen":  "2026-12-04T10:52:27",
+                        "LastSeen":  "2026-12-05T09:21:51",
+                        "Online":  true,
+                        "MissingScans":  0
+                    },
+                    {
+                        "MAC":  "0E-4E-A1-29-3B-AD",
+                        "IP":  "192.168.31.169",
+                        "FirstSeen":  "2026-12-04T10:52:27",
+                        "LastSeen":  "2026-12-05T09:21:51",
+                        "Online":  true,
+                        "MissingScans":  0
+                    },
+                    {
+                        "MAC":  "3E-64-AF-92-1C-FC",
+                        "IP":  "192.168.31.147",
+                        "FirstSeen":  "2026-12-04T10:53:07",
+                        "LastSeen":  "2026-12-05T09:21:51",
+                        "Online":  true,
+                        "MissingScans":  0
+                    },
+                    {
+                        "MAC":  "4A-78-D0-7B-B3-29",
+                        "IP":  "192.168.31.132",
+                        "FirstSeen":  "2026-12-04T10:53:40",
+                        "LastSeen":  "2026-12-05T09:21:51",
+                        "Online":  true,
+                        "MissingScans":  0
+                    },
+                    {
+                        "MAC":  "74-4C-A1-7D-21-7D",
+                        "IP":  "192.168.31.74",
+                        "FirstSeen":  "2026-12-04T10:58:59",
+                        "LastSeen":  "2026-12-04T23:27:55",
+                        "Online":  false,
+                        "MissingScans":  3
+                    },
+                    {
+                        "MAC":  "6A-B1-2C-0A-B0-06",
+                        "IP":  "192.168.31.136",
+                        "FirstSeen":  "2026-12-04T23:46:31",
+                        "LastSeen":  "2026-12-05T00:05:31",
+                        "Online":  false,
+                        "MissingScans":  3
+                    }
+                ],
+    "UpdateOffset":  191548219
+}

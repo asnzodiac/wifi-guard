@@ -1,0 +1,52 @@
+2026-12-04T10:52:24 ?? Ambaan WiFi Sentinel started on NITRO5. LAN discovery is best-effort.
+2026-12-04T10:52:31 ?? Device detected
+192.168.31.22 | IP 192.168.31.22 | MAC 08-8F-C3-1B-67-C0
+2026-12-04T10:52:32 ?? Device detected
+192.168.31.203 | IP 192.168.31.203 | MAC 6C-6A-77-39-19-BC
+2026-12-04T10:52:34 ?? Device detected
+192.168.31.5 | IP 192.168.31.5 | MAC 4E-7C-E8-AB-6B-6C
+2026-12-04T10:52:35 ?? Device detected
+192.168.31.169 | IP 192.168.31.169 | MAC 0E-4E-A1-29-3B-AD
+2026-12-04T10:53:08 ?? Device detected
+192.168.31.147 | IP 192.168.31.147 | MAC 3E-64-AF-92-1C-FC
+2026-12-04T10:53:10 Telegram polling error: Unable to find type [Net.Http.HttpClient].
+2026-12-04T10:53:40 ?? Device detected
+192.168.31.132 | IP 192.168.31.132 | MAC 4A-78-D0-7B-B3-29
+2026-12-04T10:58:59 ?? Device detected
+192.168.31.74 | IP 192.168.31.74 | MAC 74-4C-A1-7D-21-7D
+2026-12-04T22:27:39 ?? Ambaan WiFi Sentinel started on NITRO5. LAN discovery is best-effort.
+2026-12-04T22:28:53 ?? Device no longer detected (3 missed scans)
+192.168.31.22 | IP 192.168.31.22 | MAC 08-8F-C3-1B-67-C0
+2026-12-04T22:28:55 ?? Device no longer detected (3 missed scans)
+192.168.31.203 | IP 192.168.31.203 | MAC 6C-6A-77-39-19-BC
+2026-12-04T22:28:56 ?? Device no longer detected (3 missed scans)
+192.168.31.147 | IP 192.168.31.147 | MAC 3E-64-AF-92-1C-FC
+2026-12-04T22:28:59 ?? Device no longer detected (3 missed scans)
+192.168.31.132 | IP 192.168.31.132 | MAC 4A-78-D0-7B-B3-29
+2026-12-04T22:39:08 ?? Device detected again
+192.168.31.22 | IP 192.168.31.22 | MAC 08-8F-C3-1B-67-C0
+2026-12-04T23:11:52 Telegram polling error: The operation has timed out.
+2026-12-04T23:43:14 ?? Ambaan WiFi Sentinel started on NITRO5. LAN discovery is best-effort.
+2026-12-04T23:44:24 ?? Device no longer detected (3 missed scans)
+192.168.31.74 | IP 192.168.31.74 | MAC 74-4C-A1-7D-21-7D
+2026-12-04T23:46:31 ?? Device detected
+192.168.31.136 | IP 192.168.31.136 | MAC 6A-B1-2C-0A-B0-06
+2026-12-05T09:16:13 ?? Ambaan WiFi Sentinel started on NITRO5. LAN discovery is best-effort.
+2026-12-05T09:16:23 ?? Device detected again
+192.168.31.203 | IP 192.168.31.203 | MAC 6C-6A-77-39-19-BC
+2026-12-05T09:16:57 ?? Device detected again
+192.168.31.147 | IP 192.168.31.147 | MAC 3E-64-AF-92-1C-FC
+2026-12-05T09:17:30 ?? Device detected again
+192.168.31.132 | IP 192.168.31.132 | MAC 4A-78-D0-7B-B3-29
+2026-12-05T09:17:31 ?? Device no longer detected (3 missed scans)
+192.168.31.136 | IP 192.168.31.136 | MAC 6A-B1-2C-0A-B0-06
+2026-12-05T09:18:36 ?? Device no longer detected (3 missed scans)
+192.168.31.5 | IP 192.168.31.5 | MAC 4E-7C-E8-AB-6B-6C
+2026-12-05T09:18:59 ?? Ambaan WiFi Sentinel started on NITRO5. LAN discovery is best-effort.
+2026-12-05T09:19:03 ?? Ambaan WiFi Sentinel started on NITRO5. LAN discovery is best-effort.
+2026-12-05T09:20:07 ?? Device detected again
+192.168.31.5 | IP 192.168.31.5 | MAC 4E-7C-E8-AB-6B-6C
+2026-12-05T09:20:11 ?? Device detected again
+192.168.31.5 | IP 192.168.31.5 | MAC 4E-7C-E8-AB-6B-6C
+2026-12-05T09:20:15 ?? Device detected again
+192.168.31.5 | IP 192.168.31.5 | MAC 4E-7C-E8-AB-6B-6C
